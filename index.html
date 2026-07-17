@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nishad! 🌸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <iframe src="https://www.youtube.com/embed/3AtDnEC4zak?autoplay=1&loop=1&playlist=3AtDnEC4zak" allow="autoplay" style="display:none;" id="bgMusic"></iframe>
+
+    <div class="container">
+        <div id="step1" class="page-section">
+            <div class="image-box">
+                <img src="https://media.tenor.com/7gK7l4S_v84AAAAi/peach-cat-sticker.gif" alt="Cute Cat" class="cute-img">
+            </div>
+            <h2 class="title-text">Hey Prettiest Girl! ✨</h2>
+            <p class="subtitle-text">Enter your birthday passcode to open your gift (DDMM)</p>
+            <div class="input-wrapper">
+                <input type="text" id="passcodeInput" placeholder="Hint: 9th February = 0902" autocomplete="off">
+                <button id="unlockBtn" onclick="checkPasscode()">Unlock Surprise 🎁</button>
+            </div>
+            <p id="errorMsg" class="error-text hidden">Wrong passcode! Think of your special day, Nishad! 🌸</p>
+        </div>
+
+        <div id="step2" class="page-section hidden">
+            <div class="image-box">
+                <img src="https://media.tenor.com/39wH86_P6GgAAAAi/goma-holding-heart.gif" alt="Cute Cat" class="cute-img">
+            </div>
+            <h2 class="title-text">Identity Verification Needed</h2>
+            <p class="subtitle-text">Press and hold your thumb to receive your birthday love</p>
+            <div class="fingerprint-wrapper" id="fingerprintArea">
+                <div class="pulse-ring"></div>
+                <div class="fingerprint-btn">❤️</div>
+            </div>
+            <p class="instruction">Hold Thumb Here</p>
+        </div>
+
+        <div id="step3" class="page-section hidden">
+            <div class="wish-card">
+                <div class="slide-image-box">
+                    <img id="slideshowImg" src="https://media.tenor.com/j40_Hw-pLgUAAAAi/peach-and-goma-goma.gif" alt="Birthday Cat" class="slide-img">
+                </div>
+                <h1 class="birthday-title">Happy Birthday, Nishad Tasnim! 🎂🎉</h1>
+                <p id="wishText" class="wish-paragraph">May God bless you with all the happiness, success, and love in the universe. I hope your day is as bright and beautiful as your smile! 🌸</p>
+                <button id="nextBtn" onclick="goToProposal()">Next Surprise... 👉</button>
+            </div>
+        </div>
+
+        <div id="step4" class="page-section hidden">
+            <div class="image-box">
+                <img src="https://media.tenor.com/zG7K9B16_mYAAAAi/peach-goma-love.gif" alt="Love Cat" class="cute-img">
+            </div>
+            <h1 class="proposal-title">Nishad... 🌹</h1>
+            <p class="proposal-text">Ajker ei special dine ami ar moner kotha lukiye rakhte parlam na. From the first day I saw you in computer class, you became my heartbeat. Will you make my life complete? Will you be mine forever? 💍</p>
+            <div class="btn-group">
+                <button id="yesBtn" onclick="celebrate()">Yes, I Will! 💍❤️</button>
+                <button id="noBtn">No 🥺</button>
+            </div>
+        </div>
+
+        <div id="step5" class="page-section hidden">
+            <div class="image-box">
+                <img src="https://media.tenor.com/b_nN8VzM-gAAAAAi/peach-and-goma.gif" alt="Happy Celebration" class="cute-img">
+            </div>
+            <h1 class="celebrate-title">Yayyy! 💖💑🎉</h1>
+            <p class="celebrate-text">Thank you for making this the happiest birthday for me too! I promise to love you, respect you, and keep you happy forever and ever, my special girl! 😘</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
